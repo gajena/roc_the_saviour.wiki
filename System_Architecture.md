@@ -1,0 +1,1 @@
+![system_architecture](https://lh3.googleusercontent.com/vbADDvV2CJJsqxact2X98ZyFAeU7c2wJFVuZ_LZEckFD4BaJOpTscYS7p1BBLSPVqjwbBewRx-OYog=w1916-h941)
