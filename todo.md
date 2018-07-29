@@ -1,9 +1,0 @@
-- [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
-- [ ] images(labeled all four sides)
-- [ ] safety checks
-- [ ] Every package details(with available alternatives) + movidius also
-- [ ] Alternate harware possibility
-- [ ] 3-D CAD models
-- [ ] Price List
-- [ ] Assembly explanation + images
-- [ ] 
