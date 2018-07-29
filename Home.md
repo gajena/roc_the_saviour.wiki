@@ -1,6 +1,7 @@
 # Home
 Welcome to the **gajena/[roc](https://en.wikipedia.org/wiki/Roc_(mythology))_the_saviour** wiki!
->  
+>
+![the_roc](https://raw.githubusercontent.com/gajena/roc_the_saviour/master/docs/images/the_roc.JPG?token=AbrVRd6CtchEIvMmlt8P5ItqvAPBSOmXks5bZ28cwA%3D%3D)  
 ## Brief description
 
 This repository presents an open source cost-effective visual inertial navigation based search and rescues MAV's software for exploration in an unknown environment using lightweight vision based open source method and searching, picking, and disposal of peril objects using versatile gripper.
