@@ -8,3 +8,13 @@ This repository presents an open source cost-effective visual inertial navigatio
 We wish to hear your feedback in order to improve this project and fix some possible bugs. Please let us know about your developments!
 
 Use the sidebar on the right to navigate through the Wiki.  
+
+### ToDo
+- [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
+- [ ] images(labeled all four sides)
+- [ ] safety checks
+- [ ] Every package details(with available alternatives) + movidius also
+- [ ] Alternate harware possibility
+- [ ] 3-D CAD models
+- [ ] Price List
+- [ ] Assembly explanation + images
