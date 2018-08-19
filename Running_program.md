@@ -1,8 +1,17 @@
+* first run separate roscore
+* then launch rovio
+  * rovio also contain launch for bluefox and xsens
 ```sh
 roslaunch rovio rovio.launch
 # for rovio reset 
 ./rovio_ws/src/rovio/scripts 
 ```
+For visualization
+* `export ROS_MASTER_URI=http://ros_ip:11311`
+  * example: `export ROS_MASTER_URI=http://192.168.1.122:11311`
+* then launch rviz on ground station and check is mav frame aligned with world
+
+* then launch vin_mission_control.launch
 open other shell
 ```sh 
 roslaunch controller vin_mission_control.launch
@@ -28,3 +37,5 @@ launch file should look like this
 
 </launch> 
 ```
+* gripper control
+  * [Check here](https://github.com/gajena/roc_the_saviour/blob/56f53a065183cd8b020aace125be259f053b94aa/controller/scripts/gripper.py#L163)
