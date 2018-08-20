@@ -39,3 +39,6 @@ launch file should look like this
 ```
 * gripper control
   * [Check here](https://github.com/gajena/roc_the_saviour/blob/56f53a065183cd8b020aace125be259f053b94aa/controller/scripts/gripper.py#L163)
+* For waypoints go to mav_traj_ws
+  * then go to mav_tajectory_generation_ros src folder 
+  * and edit waypoint node
