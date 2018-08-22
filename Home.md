@@ -12,9 +12,13 @@ Use the sidebar on the right to navigate through the Wiki.
 
 ### Labeled Images
 
+![](https://user-images.githubusercontent.com/23055963/44455020-a60c8900-a61a-11e8-9153-87d43e9eca2b.png)
+![](https://github.com/Pravin854/The_roc---Images/blob/master/Drone_labelled_%20Pic2.png)
+![](https://github.com/Pravin854/The_roc---Images/blob/master/Drone_labelled_Pic3.png)
+![](https://github.com/Pravin854/The_roc---Images/blob/master/Drone_labelled_%20Pic4.png)
+
 ### ToDo
 - [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
-- [ ] images(labeled all four sides)
 - [ ] safety checks
 - [ ] Every package details(with available alternatives) + movidius also
 - [ ] Alternate harware possibility
