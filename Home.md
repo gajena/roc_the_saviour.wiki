@@ -10,6 +10,8 @@ We wish to hear your feedback in order to improve this project and fix some poss
 
 Use the sidebar on the right to navigate through the Wiki.  
 
+### Labeled Images
+- ![](https://drive.google.com/open?id=16G1x0Vl3NLNaImJv0j_4PzD8f1RuGAVx)
 ### ToDo
 - [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
 - [ ] images(labeled all four sides)
