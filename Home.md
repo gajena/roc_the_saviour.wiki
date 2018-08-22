@@ -24,6 +24,25 @@ Use the sidebar on the right to navigate through the Wiki.
 
 [Link to cad models](https://github.com/Pravin854/The_roc---Images/blob/master/CAD%20models-20180822T200748Z-001.zip)
 
+### Price
+
+* Movidius : 80$ (amazon.com)
+* Tarot Ironman 650: 105$ (Robotshop)
+* Pixhawk : 280$ (Robotshop)
+* mv_bluefox mlc200w(with lens): 500$ approx (our quotation price)
+* Motors(4)+battery(1) : 350$ approx (our bought price)
+* Intel NUC : 400$ (https://www.intel.com/content/www/us/en/products/boards-kits/nuc/kits.html)
+* RAM+SSD: 300$
+* Dynamixel : 300$ (our purchase price)
+* PS3 camera: 8$ (amazon.com)
+* XSENS IMU: 900$ 
+* TF mini lidar: 39$ (seed studio)
+* ESCs: 80$ approx (our purchase)
+
+ (assuming gripper 3D printing will cost approx: 100$ per unit)
+
+**The total price is**: 3400$ approx (with XSENS)
+
 ### ToDo
 - [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
 - [ ] safety checks
