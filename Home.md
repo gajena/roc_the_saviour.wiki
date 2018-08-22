@@ -20,6 +20,10 @@ Use the sidebar on the right to navigate through the Wiki.
 
 ![](https://github.com/Pravin854/The_roc---Images/blob/master/Drone_labelled_%20Pic4.png)
 
+### 3D Cad models
+
+[Link to cad models](https://github.com/Pravin854/The_roc---Images/blob/master/CAD%20models-20180822T200748Z-001.zip)
+
 ### ToDo
 - [ ] Videos Links ( pick and fly + outdoor + indoor exploration + failure recovery + dense reconstruction )
 - [ ] safety checks
