@@ -47,7 +47,7 @@ Run `sudo apt-get install ros-kinetic-voxel-grid`
 ```sh
 roslaunch rovio rovio_node.launch
 # for rovio reset 
-./rovio_ws/src/rovio/scripts 
+./rovio_ws/src/rovio/scripts/reset.sh 
 ```
 For visualization (to check that frame is alligned with world frame) 
 * `export ROS_MASTER_URI=http://ros_ip:11311`
